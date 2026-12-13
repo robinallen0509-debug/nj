@@ -21,6 +21,8 @@ const countries = topojson.feature(topo, topo.objects.countries).features;
 
 const W = 1280, H = 720;
 const PAPER = '#EFE9DC', INK = '#2B2622', TERRA = '#C07A5A', SAGE = '#A9B49A', SLATE = '#8FA3A8', IVORY = '#F7F2E6';
+// BASE=1 writes text-free map backdrops (base-*.png) for Stickman Kino to animate on top of.
+const BASE = !!process.env.BASE;
 const BOX = { x: 40, y: 80, w: 1200, h: 460 }; // map area, clear of the caption band
 
 // Modern states that were Ottoman at the empire's height (world-atlas names).
@@ -84,7 +86,7 @@ function marker(ctx, proj, [lon, lat], label, dx = 14, dy = -10) {
   ctx.font = '500 28px Noto'; ctx.fillStyle = INK; ctx.fillText(label, x + dx, y + dy);
 }
 
-function heading(ctx, text) { ctx.fillStyle = INK; ctx.font = '500 26px Noto'; ctx.fillText(text, 60, 58); }
+function heading(ctx, text) { if (BASE) return; ctx.fillStyle = INK; ctx.font = '500 26px Noto'; ctx.fillText(text, 60, 58); }
 
 function wrap(ctx, text, maxW) {
   const lines = []; let cur = '';
@@ -97,6 +99,7 @@ function wrap(ctx, text, maxW) {
 }
 
 function caption(ctx, text) {
+  if (BASE) return;
   ctx.font = '500 40px Noto';
   const lines = wrap(ctx, text, 1040);
   const lh = 52, padX = 36, padY = 14;
@@ -110,7 +113,7 @@ function caption(ctx, text) {
   ctx.textAlign = 'left';
 }
 
-async function save(canvas, name) { fs.writeFileSync(`${ART}/${name}`, await canvas.encode('png')); }
+async function save(canvas, name) { const f = BASE ? name.replace('card', 'base') : name; fs.writeFileSync(`${ART}/${f}`, await canvas.encode('png')); }
 
 // Shot 1 (0.0-2.9s): "Six hundred and twenty-three years." — the empire's footprint on the real map
 async function shot1() {
@@ -118,12 +121,14 @@ async function shot1() {
   paper(ctx);
   const proj = makeProj(8, 62, 12, 50);
   drawMap(ctx, proj);
+  if (!BASE) {
   ctx.fillStyle = PAPER; ctx.globalAlpha = 0.85;
   ctx.fillRect(60, 96, 300, 184); ctx.globalAlpha = 1;
   ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.strokeRect(60, 96, 300, 184);
   heading(ctx, 'THE OTTOMAN EMPIRE');
   ctx.font = '600 140px Noto'; ctx.fillStyle = TERRA; ctx.fillText('623', 78, 208);
   ctx.font = '500 44px Noto'; ctx.fillStyle = INK; ctx.fillText('years', 82, 262);
+  }
   caption(ctx, 'Six hundred and twenty-three years.');
   await save(c, 'card-01.png');
 }
@@ -164,9 +169,10 @@ async function shot3() {
   ctx.strokeStyle = INK; ctx.lineWidth = 2.5; ctx.stroke();
   ctx.font = '500 24px Noto'; ctx.fillStyle = INK;
   const [lx, ly] = proj.fn(30.4, 40.0);
-  ctx.fillText('frontier principality', lx - 150, ly - 70);
+  if (!BASE) ctx.fillText('frontier principality', lx - 150, ly - 70);
   // stick figure pointing at the patch from the land to the east (explainer role), 55% scale
   const [fx, fy] = proj.fn(32.5, 39.2);
+  if (!BASE) {
   ctx.save();
   ctx.translate(fx, fy); ctx.scale(0.55, 0.55); ctx.translate(-640, -520);
   ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.lineCap = 'round';
@@ -180,6 +186,7 @@ async function shot3() {
   stroke([[640, 450], [612, 520]]);
   stroke([[640, 450], [668, 520]]);
   ctx.restore();
+  }
   heading(ctx, 'NORTHWEST ANATOLIA');
   caption(ctx, 'It began as a small frontier principality in northwest Anatolia, with a leader so ordinary that history barely remembers his face.');
   await save(c, 'card-03.png');
@@ -189,6 +196,7 @@ await shot1();
 await shot2();
 await shot3();
 
+if (BASE) { console.log('wrote base backdrops'); process.exit(0); }
 const shots = [
   { card: 'card-01.png', dur: 2.9, zoom: 0 },
   { card: 'card-02.png', dur: 10.6, zoom: 0 },

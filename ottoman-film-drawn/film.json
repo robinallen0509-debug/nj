@@ -1,0 +1,1912 @@
+{
+  "$schema": "../../schema/film.schema.json",
+  "title": "The ENTIRE History of the Ottoman Empire (drawn)",
+  "format": "16:9",
+  "theme": "light",
+  "voice": {
+    "provider": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0
+  },
+  "music": {
+    "style": "none"
+  },
+  "clips": [
+    {
+      "id": "s001",
+      "label": "Cold open",
+      "duration": "auto",
+      "vo": "Six hundred and twenty-three years."
+    },
+    {
+      "id": "s002",
+      "label": "Cold open",
+      "duration": "auto",
+      "vo": "That is how long one family ruled an empire that at its height stretched across three continents, from the gates of Vienna to the deserts of Yemen."
+    },
+    {
+      "id": "s003",
+      "label": "Cold open",
+      "duration": "auto",
+      "vo": "It began as a small frontier principality in northwest Anatolia, with a leader so ordinary that history barely remembers his face."
+    },
+    {
+      "id": "s004",
+      "label": "Cold open",
+      "duration": "auto",
+      "vo": "And it ended in 1922, when a parliament decided that the sultan was no longer needed."
+    },
+    {
+      "id": "s005",
+      "label": "Cold open",
+      "duration": "auto",
+      "vo": "How does a small border state become the superpower of its age?"
+    },
+    {
+      "id": "s006",
+      "label": "Cold open",
+      "duration": "auto",
+      "vo": "How did it hold a continent for centuries?"
+    },
+    {
+      "id": "s007",
+      "label": "Cold open",
+      "duration": "auto",
+      "vo": "And why did the strongest empire on earth, at one point, become the sick man of Europe?"
+    },
+    {
+      "id": "s008",
+      "label": "Cold open",
+      "duration": "auto",
+      "vo": "Stay with me."
+    },
+    {
+      "id": "s009",
+      "label": "Cold open",
+      "duration": "auto",
+      "vo": "This is the entire story of the Ottoman Empire, from a beylik on the edge of Byzantium to the Republic of Turkey."
+    },
+    {
+      "id": "s010",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "To understand the Ottomans, you have to understand what they were born into."
+    },
+    {
+      "id": "s011",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "By the late thirteenth century, the Byzantine Empire, the Christian successor to Rome, was a shadow of itself."
+    },
+    {
+      "id": "s012",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "It had lost its heartland to the Seljuk Turks, lost Constantinople itself for a time to the Fourth Crusade in 1204, and was now surrounded on every side."
+    },
+    {
+      "id": "s013",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "Anatolia, the great peninsula of modern Turkey, had fractured into dozens of small Turkish principalities called beyliks."
+    },
+    {
+      "id": "s014",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "Each one was ruled by a bey, a local warlord who answered to nobody."
+    },
+    {
+      "id": "s015",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "On the western edge, in the region of Bithynia, near the old Byzantine city of Nicaea, sat one of the smallest of them."
+    },
+    {
+      "id": "s016",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "Its founder was a man named Osman."
+    },
+    {
+      "id": "s017",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "Most of what we know about Osman comes from later chronicles, written decades after his death."
+    },
+    {
+      "id": "s018",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "Some of it is legend."
+    },
+    {
+      "id": "s019",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "But the core is clear: he was a frontier raider."
+    },
+    {
+      "id": "s020",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "He led his men into Byzantine lands, took castles, collected plunder, and offered land and loot to anyone willing to fight beside him."
+    },
+    {
+      "id": "s021",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "This was the key."
+    },
+    {
+      "id": "s022",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "The early Ottomans were not a religious crusade or a royal court."
+    },
+    {
+      "id": "s023",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "They were a machine for turning ambition into territory."
+    },
+    {
+      "id": "s024",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "Every successful raid brought new warriors."
+    },
+    {
+      "id": "s025",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "Every new warrior brought new land."
+    },
+    {
+      "id": "s026",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "The machine grew."
+    },
+    {
+      "id": "s027",
+      "label": "The frontier",
+      "duration": "auto",
+      "vo": "And the Byzantines, weakened by civil war and bankrupt, could not stop it."
+    },
+    {
+      "id": "s028",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Osman died around 1323 or 1324."
+    },
+    {
+      "id": "s029",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "His son Orhan took the work further."
+    },
+    {
+      "id": "s030",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "In 1326, Orhan captured Bursa, a major Byzantine city in the shadow of Mount Uluda\u011f."
+    },
+    {
+      "id": "s031",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "That was a turning point."
+    },
+    {
+      "id": "s032",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Bursa became the first Ottoman capital."
+    },
+    {
+      "id": "s033",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "It was the first real city the family ruled, with markets, mosques, and merchants who paid taxes."
+    },
+    {
+      "id": "s034",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Here is a question for you."
+    },
+    {
+      "id": "s035",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Why did the Ottomans succeed where so many other beyliks failed?"
+    },
+    {
+      "id": "s036",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "The answer is surprisingly practical."
+    },
+    {
+      "id": "s037",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Osman and Orhan were brilliant at making alliances."
+    },
+    {
+      "id": "s038",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "They married into local Byzantine families."
+    },
+    {
+      "id": "s039",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "They took in converts, Christian and Muslim alike, who gave them loyalty in exchange for opportunity."
+    },
+    {
+      "id": "s040",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "And they built a standing army from something no one else had: a system of pay and land grants called timar, which rewarded soldiers with income from farmland rather than with cash from the treasury."
+    },
+    {
+      "id": "s041",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Then came the crossing that changed everything."
+    },
+    {
+      "id": "s042",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "In 1354, a bigger force of the Byzantines, lost in their civil war, invited Ottoman help."
+    },
+    {
+      "id": "s043",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Orhan's son S\u00fcleyman Pasha ferried troops across the narrow strait of the Dardanelles to the Gallipoli peninsula."
+    },
+    {
+      "id": "s044",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Once they were on European soil, the Ottomans never really left."
+    },
+    {
+      "id": "s045",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Gallipoli was a fortress."
+    },
+    {
+      "id": "s046",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Then a town."
+    },
+    {
+      "id": "s047",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Then a base."
+    },
+    {
+      "id": "s048",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Within a generation, the Ottomans controlled the Thracian plains, the same ground that would one day hold Edirne, their second capital."
+    },
+    {
+      "id": "s049",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "For the first time, a Turkish power had a foot in Europe."
+    },
+    {
+      "id": "s050",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "Byzantium was no longer the empire it had been."
+    },
+    {
+      "id": "s051",
+      "label": "The first cities",
+      "duration": "auto",
+      "vo": "It was an island in a sea of Ottoman territory."
+    },
+    {
+      "id": "s052",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "Under Murad I, the empire moved from a collection of raiding lords into a more centralized state."
+    },
+    {
+      "id": "s053",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "He took Edirne in 1369 and made it the new capital."
+    },
+    {
+      "id": "s054",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "He built a standing corps of Janissaries, soldiers raised from Christian families in the Balkans, trained, converted, and loyal to the sultan rather than to any local lord or family."
+    },
+    {
+      "id": "s055",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "This was controversial then, and it is controversial now."
+    },
+    {
+      "id": "s056",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "But it gave the Ottoman state something unusual: an army that could not turn against the throne the way the feudal lords of Europe did."
+    },
+    {
+      "id": "s057",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "In 1389, at the Battle of Kosovo, Murad was killed."
+    },
+    {
+      "id": "s058",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "The story goes that he was stabbed by a Serbian knight who pretended to surrender."
+    },
+    {
+      "id": "s059",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "Whether or not it happened quite that way, the result was real."
+    },
+    {
+      "id": "s060",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "The Serbian kingdom was crushed."
+    },
+    {
+      "id": "s061",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "Its nobles became Ottoman vassals."
+    },
+    {
+      "id": "s062",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "His son, Bayezid I, was called Y\u0131ld\u0131r\u0131m, the Thunderbolt."
+    },
+    {
+      "id": "s063",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "He moved fast."
+    },
+    {
+      "id": "s064",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "He marched across the Balkans, brought Bulgaria under his control, and laid siege to Constantinople itself."
+    },
+    {
+      "id": "s065",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "For a decade, the greatest city in Christendom was under siege."
+    },
+    {
+      "id": "s066",
+      "label": "The sultanate",
+      "duration": "auto",
+      "vo": "Then, in 1402, everything changed."
+    },
+    {
+      "id": "s067",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "In 1402, at the Battle of Ankara, Bayezid faced an enemy he had not expected."
+    },
+    {
+      "id": "s068",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "Timur, also called Tamerlane, the Central Asian conqueror, had marched west with an army that had already smashed Persia, India, and the Mongol heartland."
+    },
+    {
+      "id": "s069",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "Bayezid had pulled back from Constantinople to face him."
+    },
+    {
+      "id": "s070",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "He had an army of Ottoman and vassal troops."
+    },
+    {
+      "id": "s071",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "Timur had a host of cavalry and war elephants."
+    },
+    {
+      "id": "s072",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "The battle was a catastrophe."
+    },
+    {
+      "id": "s073",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "Bayezid was captured."
+    },
+    {
+      "id": "s074",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "Some accounts say he died in captivity, others say he was humiliated in a cage."
+    },
+    {
+      "id": "s075",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "Either way, the sultan was gone."
+    },
+    {
+      "id": "s076",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "For the next decade, the empire tore itself apart."
+    },
+    {
+      "id": "s077",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "Bayezid's sons fought for the throne."
+    },
+    {
+      "id": "s078",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "Balkan vassals rebelled."
+    },
+    {
+      "id": "s079",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "Byzantium, badly battered, got a breather."
+    },
+    {
+      "id": "s080",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "Some historians call this period the Ottoman Interregnum, and at its worst moment, it looked as though the entire project was finished."
+    },
+    {
+      "id": "s081",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "Then one man put it back together."
+    },
+    {
+      "id": "s082",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "His name was Mehmed."
+    },
+    {
+      "id": "s083",
+      "label": "The defeat",
+      "duration": "auto",
+      "vo": "And he was the one who would take Constantinople."
+    },
+    {
+      "id": "s084",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "Mehmed I reunited the empire by about 1413."
+    },
+    {
+      "id": "s085",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "His successor, Murad II, spent his reign fighting a long series of wars, mostly on the Balkan front and against the Hungarians, and he had mixed results."
+    },
+    {
+      "id": "s086",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "But by the time Murad died in 1451, the empire was strong, and his son was ready."
+    },
+    {
+      "id": "s087",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "Mehmed II was just nineteen when he became sultan for the second time."
+    },
+    {
+      "id": "s088",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "Here is what makes him remarkable."
+    },
+    {
+      "id": "s089",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "He was not just a warrior."
+    },
+    {
+      "id": "s090",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "He was a reader, a patron of artists and scholars, a man who spoke several languages and collected Greek and Latin manuscripts."
+    },
+    {
+      "id": "s091",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "He also had a clear plan."
+    },
+    {
+      "id": "s092",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "Constantinople was the prize."
+    },
+    {
+      "id": "s093",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "It sat on the Bosporus, the strait that linked the Black Sea to the Mediterranean."
+    },
+    {
+      "id": "s094",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "Whoever held it controlled trade between east and west."
+    },
+    {
+      "id": "s095",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "It was also a symbol."
+    },
+    {
+      "id": "s096",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "For centuries, the Byzantine emperors had called themselves the heirs of Rome."
+    },
+    {
+      "id": "s097",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "Mehmed wanted that inheritance for himself."
+    },
+    {
+      "id": "s098",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "In 1452, he built a fortress on the European side of the Bosporus, called Rumeli Hisar\u0131, to choke off supply ships from the north."
+    },
+    {
+      "id": "s099",
+      "label": "Mehmed the Conqueror",
+      "duration": "auto",
+      "vo": "And he commissioned a cannon, designed by the Hungarian engineer Orban, that could fire a stone ball the size of a man across the walls."
+    },
+    {
+      "id": "s100",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "On April 6, 1453, the siege began."
+    },
+    {
+      "id": "s101",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "The defenders were badly outnumbered."
+    },
+    {
+      "id": "s102",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "Estimates vary."
+    },
+    {
+      "id": "s103",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "Probably around seven to eight thousand Byzantine soldiers, many of them foreign mercenaries, against an Ottoman army that may have numbered between eighty and a hundred thousand."
+    },
+    {
+      "id": "s104",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "Constantinople had survived sieges before."
+    },
+    {
+      "id": "s105",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "Its walls were one of the most sophisticated defensive systems in the world."
+    },
+    {
+      "id": "s106",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "But Mehmed had something new."
+    },
+    {
+      "id": "s107",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "The cannon bombarded the walls for weeks."
+    },
+    {
+      "id": "s108",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "Ottoman engineers dug tunnels beneath them."
+    },
+    {
+      "id": "s109",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "And when the Byzantines tried to block the Golden Horn with a chain across its mouth, Mehmed did something no one expected."
+    },
+    {
+      "id": "s110",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "He had his men drag ships overland on greased logs, over the hills behind the city, and launch them into the Golden Horn from the other side."
+    },
+    {
+      "id": "s111",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "It was an audacious move, and it worked."
+    },
+    {
+      "id": "s112",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "The defenders were outflanked."
+    },
+    {
+      "id": "s113",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "On May 29, 1453, after a final assault, the Ottoman army broke into the city."
+    },
+    {
+      "id": "s114",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "The last emperor, Constantine XI Palaiologos, died fighting somewhere near the walls."
+    },
+    {
+      "id": "s115",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "His body was never identified with certainty."
+    },
+    {
+      "id": "s116",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "Mehmed rode into the city, and he went straight to the great church of Hagia Sophia."
+    },
+    {
+      "id": "s117",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "He ordered it converted into a mosque."
+    },
+    {
+      "id": "s118",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "And in the centuries that followed, the building would become the symbol of everything the Ottomans were."
+    },
+    {
+      "id": "s119",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "Here, I want to pause."
+    },
+    {
+      "id": "s120",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "The fall of Constantinople has been retold for centuries as a story of conquest and terror."
+    },
+    {
+      "id": "s121",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "And it was violent."
+    },
+    {
+      "id": "s122",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "Looting went on for days."
+    },
+    {
+      "id": "s123",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "But the city was not destroyed."
+    },
+    {
+      "id": "s124",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "Mehmed had plans for it."
+    },
+    {
+      "id": "s125",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "He moved Christian and Jewish communities back into the city, and he invited Greeks, Armenians, and Jews to rebuild it."
+    },
+    {
+      "id": "s126",
+      "label": "The fall of Constantinople",
+      "duration": "auto",
+      "vo": "Constantinople became Istanbul, the new capital, and within a generation, it was the richest city in the Mediterranean."
+    },
+    {
+      "id": "s127",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "In the early 1500s, the Ottoman Empire was at its peak, and its most famous sultan had taken the throne."
+    },
+    {
+      "id": "s128",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "S\u00fcleyman I, called the Magnificent by Europeans and the Lawgiver by the Ottomans, came to power in 1520."
+    },
+    {
+      "id": "s129",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "He inherited a strong state, and he made it stronger."
+    },
+    {
+      "id": "s130",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "He reformed the legal system, and he codified the laws in a way that would last for centuries."
+    },
+    {
+      "id": "s131",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "He built the architecture that defines the skyline of Istanbul still today."
+    },
+    {
+      "id": "s132",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "The greatest architect of the age, Mimar Sinan, designed hundreds of mosques, bridges, schools, and baths."
+    },
+    {
+      "id": "s133",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "S\u00fcleyman also went to war."
+    },
+    {
+      "id": "s134",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "And he went everywhere."
+    },
+    {
+      "id": "s135",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "He took Belgrade in 1521, opening the path into Hungary."
+    },
+    {
+      "id": "s136",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "At the Battle of Moh\u00e1cs in 1526, he crushed the Hungarian army and killed King Louis II."
+    },
+    {
+      "id": "s137",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "The Hungarian kingdom fell apart, and the Ottomans held much of its territory for the next century and a half."
+    },
+    {
+      "id": "s138",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "In 1529, S\u00fcleyman laid siege to Vienna."
+    },
+    {
+      "id": "s139",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "It was the furthest west any Ottoman army would ever reach."
+    },
+    {
+      "id": "s140",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "The siege failed, partly because of winter, partly because the city's walls held."
+    },
+    {
+      "id": "s141",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "But the Ottomans were no longer just a land power."
+    },
+    {
+      "id": "s142",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "They had a navy."
+    },
+    {
+      "id": "s143",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "Under Hayreddin Barbarossa, Ottoman fleets dominated the Mediterranean."
+    },
+    {
+      "id": "s144",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "They took Tunis, raided the coasts of Italy and Spain, and forced Venice to pay tribute."
+    },
+    {
+      "id": "s145",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "By 1541, the Ottoman Empire stretched from Budapest to Baghdad, from Algiers to the Persian Gulf."
+    },
+    {
+      "id": "s146",
+      "label": "The century of S\u00fcleyman",
+      "duration": "auto",
+      "vo": "In much of Europe, the Ottomans were the most feared power on earth."
+    },
+    {
+      "id": "s147",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "Here is where things start to change."
+    },
+    {
+      "id": "s148",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "S\u00fcleyman was the last great sultan who led his armies in person."
+    },
+    {
+      "id": "s149",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "After him, the sultans spent more time in the palace, and the royal court became a battleground for influence."
+    },
+    {
+      "id": "s150",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "This period is sometimes called the Sultanate of Women, because the mothers, wives, and favorites of the sultans became deeply powerful."
+    },
+    {
+      "id": "s151",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "H\u00fcrrem Sultan, S\u00fcleyman's wife, was one of the most influential women of her era."
+    },
+    {
+      "id": "s152",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "She corresponded with foreign diplomats and shaped imperial policy."
+    },
+    {
+      "id": "s153",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "But court politics also created a new problem."
+    },
+    {
+      "id": "s154",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "There was no longer a clear rule for who would succeed."
+    },
+    {
+      "id": "s155",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "Princes were executed to secure the throne."
+    },
+    {
+      "id": "s156",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "Factions formed."
+    },
+    {
+      "id": "s157",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "Viziers fought each other."
+    },
+    {
+      "id": "s158",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "The empire kept expanding for a time, under sultans like Selim II, who took Cyprus in 1571."
+    },
+    {
+      "id": "s159",
+      "label": "The question of succession",
+      "duration": "auto",
+      "vo": "But the disaster that followed made the danger clear."
+    },
+    {
+      "id": "s160",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "On October 7, 1571, a Holy League fleet, led by Spain and Venice, met the Ottoman navy at the Gulf of Patras, off the coast of Greece."
+    },
+    {
+      "id": "s161",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "It was one of the largest naval battles in history."
+    },
+    {
+      "id": "s162",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "The Ottomans lost badly."
+    },
+    {
+      "id": "s163",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "Their admiral was killed, their galleys were burned, and thousands of their sailors were captured."
+    },
+    {
+      "id": "s164",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "For the first time in decades, the Ottomans were not invincible at sea."
+    },
+    {
+      "id": "s165",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "But here is the surprising part."
+    },
+    {
+      "id": "s166",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "The Ottomans rebuilt the fleet within a year."
+    },
+    {
+      "id": "s167",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "The empire could lose a battle and still stay in the fight."
+    },
+    {
+      "id": "s168",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "That is a lesson that repeats throughout Ottoman history."
+    },
+    {
+      "id": "s169",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "The empire was not weak because it lost."
+    },
+    {
+      "id": "s170",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "It was strong because it could rebuild."
+    },
+    {
+      "id": "s171",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "But the cracks were there."
+    },
+    {
+      "id": "s172",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "Lepanto was a warning, and the empire spent the next century struggling with money, with rebellion, and with the growing power of its neighbors."
+    },
+    {
+      "id": "s173",
+      "label": "Lepanto",
+      "duration": "auto",
+      "vo": "And that was just the beginning."
+    },
+    {
+      "id": "s174",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "Historians have argued about the so-called decline of the Ottoman Empire for generations."
+    },
+    {
+      "id": "s175",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "Was it really declining?"
+    },
+    {
+      "id": "s176",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "Or was it simply adjusting to a world that had changed?"
+    },
+    {
+      "id": "s177",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "Let's look at what happened."
+    },
+    {
+      "id": "s178",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "In the 1600s, the empire faced a series of revolts, economic pressures, and an enormous silver influx from the Americas that caused inflation across the Mediterranean."
+    },
+    {
+      "id": "s179",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "The timar system, which had powered the early army, slowly broke down."
+    },
+    {
+      "id": "s180",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "Land grants became inherited, and fewer soldiers were actually fighting for the sultan."
+    },
+    {
+      "id": "s181",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "In 1683, the Ottomans made one last serious attempt on Vienna."
+    },
+    {
+      "id": "s182",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "The city held."
+    },
+    {
+      "id": "s183",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "A coalition led by Polish King Jan Sobieski broke the siege, and the Ottoman army retreated in ruin."
+    },
+    {
+      "id": "s184",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "The Treaty of Karlowitz in 1699 was the first major peace that forced the Ottomans to give up large amounts of territory in Hungary."
+    },
+    {
+      "id": "s185",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "It was a shock."
+    },
+    {
+      "id": "s186",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "For the first time, an Ottoman sultan had signed away land to a Christian power in exchange for peace on paper, and it was not the last time."
+    },
+    {
+      "id": "s187",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "Still, the empire was not dying yet."
+    },
+    {
+      "id": "s188",
+      "label": "The long decline?",
+      "duration": "auto",
+      "vo": "It was bruised, but it could still fight."
+    },
+    {
+      "id": "s189",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "The eighteenth and nineteenth centuries brought a new rival: Russia."
+    },
+    {
+      "id": "s190",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "Under Peter the Great and Catherine the Great, Russia pushed south."
+    },
+    {
+      "id": "s191",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "It fought the Ottomans in a series of wars, and it kept winning."
+    },
+    {
+      "id": "s192",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "By 1774, the Treaty of K\u00fc\u00e7\u00fck Kaynarca gave Russia a foothold on the Black Sea and the right to speak for Orthodox Christians inside the Ottoman lands."
+    },
+    {
+      "id": "s193",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "It was the beginning of a long pattern: Russia claimed to protect the Christians of the Balkans, and that claim gave it a reason to intervene again and again."
+    },
+    {
+      "id": "s194",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "And the Balkans themselves were changing."
+    },
+    {
+      "id": "s195",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "The Serbs rebelled in 1804."
+    },
+    {
+      "id": "s196",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "Then the Greeks."
+    },
+    {
+      "id": "s197",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "In 1821, the Greek War of Independence began."
+    },
+    {
+      "id": "s198",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "The Ottomans fought hard."
+    },
+    {
+      "id": "s199",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "But European powers, including Britain, France, and Russia, intervened."
+    },
+    {
+      "id": "s200",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "At the Battle of Navarino in 1827, a combined fleet destroyed the Ottoman and Egyptian navies."
+    },
+    {
+      "id": "s201",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "Greece won its independence in 1830."
+    },
+    {
+      "id": "s202",
+      "label": "The empire and its neighbors",
+      "duration": "auto",
+      "vo": "It was the first time a major European power had won independence from the Ottomans with outside help, and it would not be the last."
+    },
+    {
+      "id": "s203",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "In 1839, a young sultan named Abd\u00fclmecid I issued the Edict of G\u00fclhane."
+    },
+    {
+      "id": "s204",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "It promised equal treatment under the law for all subjects, regardless of religion, and it promised protection of life, honor, and property."
+    },
+    {
+      "id": "s205",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "This was the beginning of the Tanzimat, the Reorganization."
+    },
+    {
+      "id": "s206",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "For the next forty years, the empire rebuilt its government along European lines."
+    },
+    {
+      "id": "s207",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "It created ministries, courts, schools, a modern postal system, and a railway."
+    },
+    {
+      "id": "s208",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "It opened Western-style universities."
+    },
+    {
+      "id": "s209",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "It tried to create a shared Ottoman identity that could hold together a population of Turks, Greeks, Armenians, Arabs, Kurds, Albanians, Bulgarians, Jews, and dozens of other peoples."
+    },
+    {
+      "id": "s210",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "Was it successful?"
+    },
+    {
+      "id": "s211",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "That depends on who you ask."
+    },
+    {
+      "id": "s212",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "The reforms modernized the state, but they also created new tensions."
+    },
+    {
+      "id": "s213",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "Some communities felt the reforms helped them."
+    },
+    {
+      "id": "s214",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "Others felt they had lost their old privileges and gained nothing in return."
+    },
+    {
+      "id": "s215",
+      "label": "The Tanzimat",
+      "duration": "auto",
+      "vo": "Still, the reforms built the framework for what came next, both the constitution of 1876 and the modern state that would one day rise from the ashes."
+    },
+    {
+      "id": "s216",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "In 1853, the Ottomans went to war with Russia over control of Christian holy places in Jerusalem and the Balkans."
+    },
+    {
+      "id": "s217",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "Within a year, Britain and France had joined the Ottomans in the Crimean War."
+    },
+    {
+      "id": "s218",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "The Ottomans won the early battles, but the war was costly."
+    },
+    {
+      "id": "s219",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "And when it ended in 1856, the empire had a problem it could not solve: money."
+    },
+    {
+      "id": "s220",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "To fund its wars and its reforms, the Ottoman state had borrowed heavily from European banks."
+    },
+    {
+      "id": "s221",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "By the 1870s, the interest was crushing."
+    },
+    {
+      "id": "s222",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "In 1875, the empire announced it could not pay its debts."
+    },
+    {
+      "id": "s223",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "In 1881, an international commission took control of key tax revenues to pay back European creditors."
+    },
+    {
+      "id": "s224",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "That was a humiliating moment."
+    },
+    {
+      "id": "s225",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "For the first time, foreign bankers were collecting Ottoman taxes directly."
+    },
+    {
+      "id": "s226",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "The empire was no longer fully independent in its own finances."
+    },
+    {
+      "id": "s227",
+      "label": "The Crimean War and the debt",
+      "duration": "auto",
+      "vo": "And the Balkan crisis was getting worse."
+    },
+    {
+      "id": "s228",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "In 1877, Russia declared war on the Ottomans again."
+    },
+    {
+      "id": "s229",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "The Russian army reached the gates of Istanbul."
+    },
+    {
+      "id": "s230",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "The war ended with the Treaty of San Stefano, which created a large Bulgarian state under Russian influence."
+    },
+    {
+      "id": "s231",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "The other great powers, Britain and Austria-Hungary, objected, and at the Congress of Berlin in 1878, the borders were redrawn again."
+    },
+    {
+      "id": "s232",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "The Ottomans lost even more land."
+    },
+    {
+      "id": "s233",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "Serbia, Montenegro, and Romania became fully independent."
+    },
+    {
+      "id": "s234",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "Bosnia went to Austria-Hungary to administer."
+    },
+    {
+      "id": "s235",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "Cyprus was handed to Britain to manage."
+    },
+    {
+      "id": "s236",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "That was the pattern of the late nineteenth century."
+    },
+    {
+      "id": "s237",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "Each war brought new losses."
+    },
+    {
+      "id": "s238",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "Each treaty drew new borders."
+    },
+    {
+      "id": "s239",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "And each new border created new nationalism, new grievances, and new enemies."
+    },
+    {
+      "id": "s240",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "By 1908, a group of reformers calling themselves the Committee of Union and Progress, known as the Young Turks, forced the sultan to restore the constitution of 1876."
+    },
+    {
+      "id": "s241",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "For a few brief years, there was an elected parliament."
+    },
+    {
+      "id": "s242",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "But the Young Turks soon became authoritarian themselves."
+    },
+    {
+      "id": "s243",
+      "label": "The Balkan storm",
+      "duration": "auto",
+      "vo": "And the world was about to go to war."
+    },
+    {
+      "id": "s244",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "In 1911, Italy invaded Ottoman Libya."
+    },
+    {
+      "id": "s245",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "The Ottomans lost the war and gave up their last North African territories."
+    },
+    {
+      "id": "s246",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "Then, in 1912, the Balkan League, Serbia, Bulgaria, Greece, and Montenegro, attacked the Ottomans together."
+    },
+    {
+      "id": "s247",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "The Ottomans lost nearly all of their remaining European territory in just a few months."
+    },
+    {
+      "id": "s248",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "Edirne, the old capital, was lost."
+    },
+    {
+      "id": "s249",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "The Ottoman Empire, for the first time in its history, was no longer a European power in any real sense."
+    },
+    {
+      "id": "s250",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "Then came the First World War."
+    },
+    {
+      "id": "s251",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "In October 1914, the Ottomans joined the Central Powers, Germany and Austria-Hungary."
+    },
+    {
+      "id": "s252",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "The decision was driven by fear, by alliance politics, and by the hope of regaining territory."
+    },
+    {
+      "id": "s253",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "Historians still argue about whether it was a rational choice."
+    },
+    {
+      "id": "s254",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "The war was brutal."
+    },
+    {
+      "id": "s255",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "The Ottomans fought the British at Gallipoli in 1915, and they held the line."
+    },
+    {
+      "id": "s256",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "They fought Russia in the Caucasus, and they fought Britain in Mesopotamia and Palestine."
+    },
+    {
+      "id": "s257",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "They lost much of that ground."
+    },
+    {
+      "id": "s258",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "And during the war, the Ottoman government carried out the mass deportation and killing of Armenians, a tragedy that continues to be deeply painful and debated."
+    },
+    {
+      "id": "s259",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "This was a dark chapter."
+    },
+    {
+      "id": "s260",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "It deserves to be told with care, with the names of victims remembered, and with honest historical sources."
+    },
+    {
+      "id": "s261",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "In October 1918, with the Central Powers collapsing, the Ottomans signed the Armistice of Mudros."
+    },
+    {
+      "id": "s262",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "The empire was defeated."
+    },
+    {
+      "id": "s263",
+      "label": "The last war",
+      "duration": "auto",
+      "vo": "And the victors began carving up what remained."
+    },
+    {
+      "id": "s264",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "The Treaty of S\u00e8vres in 1920 divided the remaining Ottoman lands among the victorious powers."
+    },
+    {
+      "id": "s265",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "Britain and France took control of the Arab provinces."
+    },
+    {
+      "id": "s266",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "Italy and Greece took pieces of Anatolia."
+    },
+    {
+      "id": "s267",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "An independent Armenia and an autonomous Kurdistan were proposed."
+    },
+    {
+      "id": "s268",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "But the treaty was never fully implemented, because a new movement was rising in Anatolia."
+    },
+    {
+      "id": "s269",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "Mustafa Kemal, a former Ottoman general who had won a famous defense at Gallipoli, led a nationalist resistance against the occupation."
+    },
+    {
+      "id": "s270",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "He called it the Turkish War of Independence."
+    },
+    {
+      "id": "s271",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "Here is the interesting question."
+    },
+    {
+      "id": "s272",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "Was Mustafa Kemal fighting against the Ottomans, or to save them?"
+    },
+    {
+      "id": "s273",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "The answer is complicated."
+    },
+    {
+      "id": "s274",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "He initially worked within the Ottoman system."
+    },
+    {
+      "id": "s275",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "But by 1920, the sultan's government in Istanbul was under occupation and seen by many as a puppet of the Allies."
+    },
+    {
+      "id": "s276",
+      "label": "The carve-up",
+      "duration": "auto",
+      "vo": "Kemal set up a rival government in Ankara, backed by a new national assembly."
+    },
+    {
+      "id": "s277",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "Between 1919 and 1922, the Turkish forces fought Greece, France, Italy, and Armenia on several fronts."
+    },
+    {
+      "id": "s278",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "The Greek army pushed deep into Anatolia, reaching within a hundred kilometers of Ankara."
+    },
+    {
+      "id": "s279",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "Then, in 1922, Kemal's forces counterattacked, and at the Battle of Dumlup\u0131nar, they broke the Greek army."
+    },
+    {
+      "id": "s280",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "The Greeks retreated."
+    },
+    {
+      "id": "s281",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "The Turkish army swept into Izmir in September 1922."
+    },
+    {
+      "id": "s282",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "What followed was devastating."
+    },
+    {
+      "id": "s283",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "The city of Smyrna, now Izmir, burned."
+    },
+    {
+      "id": "s284",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "The exact causes of the fire are still debated."
+    },
+    {
+      "id": "s285",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "But the destruction of the city's Greek and Armenian communities was a catastrophe."
+    },
+    {
+      "id": "s286",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "Hundreds of thousands of people were displaced in the exchange of populations that followed."
+    },
+    {
+      "id": "s287",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "This is one of the most painful episodes of the entire war era."
+    },
+    {
+      "id": "s288",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "Millions of lives were uprooted."
+    },
+    {
+      "id": "s289",
+      "label": "The war of independence",
+      "duration": "auto",
+      "vo": "Communities that had lived together for centuries were separated."
+    },
+    {
+      "id": "s290",
+      "label": "The end of a dynasty",
+      "duration": "auto",
+      "vo": "On November 1, 1922, the Grand National Assembly in Ankara voted to abolish the sultanate."
+    },
+    {
+      "id": "s291",
+      "label": "The end of a dynasty",
+      "duration": "auto",
+      "vo": "The last sultan, Mehmed VI, fled Istanbul aboard a British warship."
+    },
+    {
+      "id": "s292",
+      "label": "The end of a dynasty",
+      "duration": "auto",
+      "vo": "The six-hundred-year dynasty was over."
+    },
+    {
+      "id": "s293",
+      "label": "The end of a dynasty",
+      "duration": "auto",
+      "vo": "The Treaty of Lausanne, signed in 1923, recognized the new Turkish state and set its borders."
+    },
+    {
+      "id": "s294",
+      "label": "The end of a dynasty",
+      "duration": "auto",
+      "vo": "And on October 29, 1923, the Republic of Turkey was declared, with Mustafa Kemal as its first president."
+    },
+    {
+      "id": "s295",
+      "label": "The end of a dynasty",
+      "duration": "auto",
+      "vo": "In 1924, the caliphate, the office of religious leader of the Muslim world, was also abolished."
+    },
+    {
+      "id": "s296",
+      "label": "The end of a dynasty",
+      "duration": "auto",
+      "vo": "It was the end of an institution that had existed, in various forms, since the death of the Prophet Muhammad's successors."
+    },
+    {
+      "id": "s297",
+      "label": "The end of a dynasty",
+      "duration": "auto",
+      "vo": "The Ottoman Empire was gone."
+    },
+    {
+      "id": "s298",
+      "label": "The end of a dynasty",
+      "duration": "auto",
+      "vo": "What replaced it was something new, and it would be shaped by the same forces that had built the empire in the first place: ambition, adaptation, and the ability to reinvent itself."
+    },
+    {
+      "id": "s299",
+      "label": "The legacy",
+      "duration": "auto",
+      "vo": "So what did the Ottomans leave behind?"
+    },
+    {
+      "id": "s300",
+      "label": "The legacy",
+      "duration": "auto",
+      "vo": "They left a city, Istanbul, that still stands as one of the most extraordinary places on earth."
+    },
+    {
+      "id": "s301",
+      "label": "The legacy",
+      "duration": "auto",
+      "vo": "They left architecture, from the mosques of Sinan to the palaces of Topkap\u0131."
+    },
+    {
+      "id": "s302",
+      "label": "The legacy",
+      "duration": "auto",
+      "vo": "They left a legal tradition, a bureaucratic system, a tax structure, and a way of organizing multiethnic populations that historians still study."
+    },
+    {
+      "id": "s303",
+      "label": "The legacy",
+      "duration": "auto",
+      "vo": "They also left a lot of questions."
+    },
+    {
+      "id": "s304",
+      "label": "The legacy",
+      "duration": "auto",
+      "vo": "Were they conquerors, or builders?"
+    },
+    {
+      "id": "s305",
+      "label": "The legacy",
+      "duration": "auto",
+      "vo": "Were they a tolerant empire, or a repressive one?"
+    },
+    {
+      "id": "s306",
+      "label": "The legacy",
+      "duration": "auto",
+      "vo": "Were they a decline, or a transformation?"
+    },
+    {
+      "id": "s307",
+      "label": "The legacy",
+      "duration": "auto",
+      "vo": "The honest answer is that they were all of these things."
+    },
+    {
+      "id": "s308",
+      "label": "The legacy",
+      "duration": "auto",
+      "vo": "The Ottoman Empire was not a single story."
+    },
+    {
+      "id": "s309",
+      "label": "The legacy",
+      "duration": "auto",
+      "vo": "It was a long, complicated, sometimes brutal, sometimes brilliant experiment in ruling people who were not all alike."
+    },
+    {
+      "id": "s310",
+      "label": "Outro",
+      "duration": "auto",
+      "vo": "From a frontier raider named Osman, to a sultan who took the greatest city of his age, to an empire that stretched across three continents, to a dynasty that ended in 1922."
+    },
+    {
+      "id": "s311",
+      "label": "Outro",
+      "duration": "auto",
+      "vo": "Six hundred and twenty-three years."
+    },
+    {
+      "id": "s312",
+      "label": "Outro",
+      "duration": "auto",
+      "vo": "If you learned something today, subscribe, and tell me in the comments: which empire should we cover next?"
+    },
+    {
+      "id": "s313",
+      "label": "Outro",
+      "duration": "auto",
+      "vo": "The Mongols?"
+    },
+    {
+      "id": "s314",
+      "label": "Outro",
+      "duration": "auto",
+      "vo": "The Mughals?"
+    },
+    {
+      "id": "s315",
+      "label": "Outro",
+      "duration": "auto",
+      "vo": "Or the Byzantines, from the other side?"
+    },
+    {
+      "id": "s316",
+      "label": "Outro",
+      "duration": "auto",
+      "vo": "Thanks for watching."
+    }
+  ]
+}
